@@ -17,3 +17,13 @@
   "video_id": "dQw4w9WgXcQ",
   "summary": "Summarized transcript text"
 }
+```
+
+## Error Handling
+
+- 400 Bad Request: invalid or missing parameters
+
+- 500 Internal Server Error: transcript unavailable or model failure
+
+---
+
